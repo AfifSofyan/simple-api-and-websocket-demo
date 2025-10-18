@@ -11,10 +11,10 @@ This repository contains two small applications built with **C# (.NET 8)** that 
 
 ```
 .
-├── RestApiApp/
+├── TodoApi/
 │   └── Program.cs
 │
-└── WebSocketApp/
+└── WebsocketServer/
     └── Program.cs
 ```
 
@@ -35,7 +35,7 @@ A minimal RESTful API that stores data in memory.
 
 ### Run
 ```bash
-cd RestApiApp
+cd TodoApi
 dotnet run
 ```
 Then open:  
@@ -49,14 +49,8 @@ A simple WebSocket server that broadcasts messages between connected clients.
 
 ### Run
 ```bash
-cd WebSocketApp
+cd WebsocketServer
 dotnet run
-```
-
-Connect using `wscat`:
-```bash
-npm install -g wscat
-wscat -c ws://localhost:5001/ws
 ```
 
 Send any message — all connected clients will receive it.
